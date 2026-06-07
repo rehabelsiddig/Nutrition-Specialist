@@ -1,0 +1,2733 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Dr. Rehab Elsiddig Ahmed Mustafa – Nutrition Specialist, Community Health Researcher & Lecturer. PhD in Community Health, 20+ years experience in Sudan." />
+  <meta name="keywords" content="Nutrition Specialist, Community Health, Sudan, Dr. Rehab Elsiddig, Nutritionist, Gezira, Public Health" />
+  <meta property="og:title" content="Dr. Rehab Elsiddig – Nutrition Specialist" />
+  <meta property="og:description" content="Portfolio of Dr. Rehab Elsiddig Ahmed Mustafa, Sudanese Nutrition Specialist and Community Health Researcher." />
+  <title>Dr. Rehab Elsiddig Ahmed Mustafa – Nutrition Specialist</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;600&family=Noto+Kufi+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <style>
+    /* ============================
+       CSS CUSTOM PROPERTIES
+    ============================ */
+    :root {
+      --clr-bg:          #f8faf9;
+      --clr-surface:     #ffffff;
+      --clr-surface2:    #eef4f1;
+      --clr-border:      #d4e6dd;
+      --clr-text:        #1a2e26;
+      --clr-text-muted:  #5a7a6e;
+      --clr-primary:     #1d7a5f;
+      --clr-primary-lt:  #2fa882;
+      --clr-accent:      #c8a96e;
+      --clr-accent2:     #4a9e8a;
+      --clr-hero-grad1:  #0d4f3a;
+      --clr-hero-grad2:  #1d7a5f;
+      --clr-hero-grad3:  #2a9e7a;
+      --shadow-sm:       0 2px 12px rgba(29,122,95,0.08);
+      --shadow-md:       0 8px 32px rgba(29,122,95,0.12);
+      --shadow-lg:       0 20px 60px rgba(29,122,95,0.18);
+      --radius-sm:       8px;
+      --radius-md:       16px;
+      --radius-lg:       24px;
+      --font-display:    'Cormorant Garamond', Georgia, serif;
+      --font-body:       'DM Sans', sans-serif;
+      --font-arabic:     'Noto Kufi Arabic', sans-serif;
+      --transition:      0.35s cubic-bezier(0.4,0,0.2,1);
+    }
+
+    [data-theme="dark"] {
+      --clr-bg:          #0e1a15;
+      --clr-surface:     #162319;
+      --clr-surface2:    #1e2f27;
+      --clr-border:      #2a4035;
+      --clr-text:        #e8f2ee;
+      --clr-text-muted:  #8ab5a3;
+      --clr-primary:     #2fa882;
+      --clr-primary-lt:  #4dc9a0;
+      --clr-accent:      #d4b87a;
+      --clr-accent2:     #5bbaa6;
+      --clr-hero-grad1:  #071209;
+      --clr-hero-grad2:  #0d4f3a;
+      --clr-hero-grad3:  #1d7a5f;
+      --shadow-sm:       0 2px 12px rgba(0,0,0,0.3);
+      --shadow-md:       0 8px 32px rgba(0,0,0,0.4);
+      --shadow-lg:       0 20px 60px rgba(0,0,0,0.5);
+    }
+
+    /* ============================
+       RESET & BASE
+    ============================ */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; font-size: 16px; }
+
+    body {
+      font-family: var(--font-body);
+      background: var(--clr-bg);
+      color: var(--clr-text);
+      line-height: 1.7;
+      overflow-x: hidden;
+      transition: background var(--transition), color var(--transition);
+    }
+
+    [lang="ar"] body,
+    html[dir="rtl"] body { font-family: var(--font-arabic); }
+
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+    button { cursor: pointer; border: none; background: none; font-family: inherit; }
+    ul { list-style: none; }
+
+    .container {
+      width: 90%;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    section { padding: 100px 0; }
+
+    /* ============================
+       TYPOGRAPHY
+    ============================ */
+    .section-label {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--clr-primary);
+      margin-bottom: 12px;
+    }
+
+    .section-title {
+      font-family: var(--font-display);
+      font-size: clamp(2rem, 4vw, 3rem);
+      font-weight: 700;
+      line-height: 1.2;
+      color: var(--clr-text);
+      margin-bottom: 16px;
+    }
+
+    .section-sub {
+      font-size: 1.05rem;
+      color: var(--clr-text-muted);
+      max-width: 600px;
+      margin-bottom: 60px;
+    }
+
+    html[dir="rtl"] .section-sub { font-family: var(--font-arabic); }
+
+    /* ============================
+       LOADING SCREEN
+    ============================ */
+    #loader {
+      position: fixed;
+      inset: 0;
+      background: var(--clr-hero-grad1);
+      z-index: 9999;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 24px;
+      transition: opacity 0.6s ease, visibility 0.6s ease;
+    }
+
+    #loader.hidden { opacity: 0; visibility: hidden; pointer-events: none; }
+
+    .loader-icon {
+      width: 64px;
+      height: 64px;
+      border: 3px solid rgba(255,255,255,0.15);
+      border-top-color: var(--clr-accent);
+      border-radius: 50%;
+      animation: spin 0.9s linear infinite;
+    }
+
+    .loader-text {
+      font-family: var(--font-display);
+      font-size: 1.5rem;
+      color: rgba(255,255,255,0.9);
+      letter-spacing: 0.05em;
+    }
+
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    /* ============================
+       NAVBAR
+    ============================ */
+    #navbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 1000;
+      padding: 18px 0;
+      transition: all var(--transition);
+    }
+
+    #navbar.scrolled {
+      background: var(--clr-surface);
+      box-shadow: var(--shadow-sm);
+      padding: 12px 0;
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .nav-logo {
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: #fff;
+      transition: color var(--transition);
+      white-space: nowrap;
+    }
+
+    #navbar.scrolled .nav-logo { color: var(--clr-primary); }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+    }
+
+    .nav-links a {
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: rgba(255,255,255,0.85);
+      transition: color var(--transition);
+      position: relative;
+    }
+
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      bottom: -4px;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background: var(--clr-accent);
+      transition: width var(--transition);
+    }
+
+    html[dir="rtl"] .nav-links a::after { left: auto; right: 0; }
+
+    .nav-links a:hover::after, .nav-links a.active::after { width: 100%; }
+
+    #navbar.scrolled .nav-links a { color: var(--clr-text-muted); }
+    #navbar.scrolled .nav-links a:hover { color: var(--clr-primary); }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .btn-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.95rem;
+      color: rgba(255,255,255,0.85);
+      background: rgba(255,255,255,0.1);
+      transition: all var(--transition);
+    }
+
+    .btn-icon:hover { background: rgba(255,255,255,0.2); color: #fff; }
+
+    #navbar.scrolled .btn-icon { color: var(--clr-text); background: var(--clr-surface2); }
+    #navbar.scrolled .btn-icon:hover { background: var(--clr-primary); color: #fff; }
+
+    .lang-btn {
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      width: auto;
+      padding: 0 14px;
+      border-radius: 20px;
+    }
+
+    /* Hamburger */
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      padding: 6px;
+    }
+
+    .hamburger span {
+      display: block;
+      width: 24px;
+      height: 2px;
+      background: rgba(255,255,255,0.85);
+      border-radius: 2px;
+      transition: all var(--transition);
+    }
+
+    #navbar.scrolled .hamburger span { background: var(--clr-text); }
+
+    .hamburger.open span:nth-child(1) { transform: rotate(45deg) translate(5px, 5px); }
+    .hamburger.open span:nth-child(2) { opacity: 0; }
+    .hamburger.open span:nth-child(3) { transform: rotate(-45deg) translate(5px, -5px); }
+
+    /* Mobile menu */
+    .mobile-menu {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: var(--clr-surface);
+      z-index: 999;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 32px;
+      opacity: 0;
+      visibility: hidden;
+      transition: all var(--transition);
+    }
+
+    .mobile-menu.open { opacity: 1; visibility: visible; }
+
+    .mobile-menu a {
+      font-family: var(--font-display);
+      font-size: 2rem;
+      font-weight: 600;
+      color: var(--clr-text);
+      transition: color var(--transition);
+    }
+
+    .mobile-menu a:hover { color: var(--clr-primary); }
+
+    /* ============================
+       HERO SECTION
+    ============================ */
+    #hero {
+      min-height: 100vh;
+      background: linear-gradient(135deg, var(--clr-hero-grad1) 0%, var(--clr-hero-grad2) 55%, var(--clr-hero-grad3) 100%);
+      position: relative;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      padding: 0;
+    }
+
+    /* Decorative background elements */
+    .hero-bg-circle {
+      position: absolute;
+      border-radius: 50%;
+      border: 1px solid rgba(255,255,255,0.06);
+      pointer-events: none;
+    }
+
+    .hero-bg-circle:nth-child(1) { width: 600px; height: 600px; top: -150px; right: -150px; }
+    .hero-bg-circle:nth-child(2) { width: 400px; height: 400px; bottom: -100px; left: -100px; border-color: rgba(200,169,110,0.1); }
+    .hero-bg-circle:nth-child(3) { width: 200px; height: 200px; top: 40%; right: 20%; border-color: rgba(255,255,255,0.04); }
+
+    .hero-grain {
+      position: absolute;
+      inset: 0;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+      opacity: 0.4;
+      pointer-events: none;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: center;
+      padding: 120px 0 80px;
+    }
+
+    .hero-eyebrow {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 20px;
+      opacity: 0;
+      transform: translateY(20px);
+      animation: fadeUp 0.7s ease 0.3s forwards;
+    }
+
+    .hero-eyebrow-line {
+      width: 40px;
+      height: 2px;
+      background: var(--clr-accent);
+    }
+
+    .hero-eyebrow span {
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--clr-accent);
+    }
+
+    .hero-name {
+      font-family: var(--font-display);
+      font-size: clamp(2.5rem, 5vw, 4.5rem);
+      font-weight: 700;
+      color: #fff;
+      line-height: 1.1;
+      margin-bottom: 16px;
+      opacity: 0;
+      transform: translateY(20px);
+      animation: fadeUp 0.7s ease 0.5s forwards;
+    }
+
+    .hero-title-wrap {
+      min-height: 2em;
+      margin-bottom: 24px;
+      opacity: 0;
+      transform: translateY(20px);
+      animation: fadeUp 0.7s ease 0.7s forwards;
+    }
+
+    .hero-title-typed {
+      font-size: clamp(1rem, 2vw, 1.3rem);
+      color: rgba(255,255,255,0.75);
+      font-weight: 300;
+    }
+
+    .cursor-blink {
+      display: inline-block;
+      width: 2px;
+      height: 1.1em;
+      background: var(--clr-accent);
+      margin-left: 3px;
+      vertical-align: middle;
+      animation: blink 1s step-end infinite;
+    }
+
+    @keyframes blink { 50% { opacity: 0; } }
+
+    .hero-desc {
+      font-size: 1rem;
+      color: rgba(255,255,255,0.65);
+      max-width: 500px;
+      margin-bottom: 40px;
+      line-height: 1.8;
+      opacity: 0;
+      transform: translateY(20px);
+      animation: fadeUp 0.7s ease 0.9s forwards;
+    }
+
+    .hero-btns {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      opacity: 0;
+      transform: translateY(20px);
+      animation: fadeUp 0.7s ease 1.1s forwards;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 14px 28px;
+      background: var(--clr-accent);
+      color: #1a2e26;
+      font-weight: 600;
+      font-size: 0.9rem;
+      border-radius: var(--radius-sm);
+      transition: all var(--transition);
+      box-shadow: 0 4px 20px rgba(200,169,110,0.35);
+    }
+
+    .btn-primary:hover {
+      background: #d9bc85;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 28px rgba(200,169,110,0.45);
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 14px 28px;
+      border: 1.5px solid rgba(255,255,255,0.3);
+      color: rgba(255,255,255,0.9);
+      font-weight: 500;
+      font-size: 0.9rem;
+      border-radius: var(--radius-sm);
+      transition: all var(--transition);
+    }
+
+    .btn-secondary:hover {
+      background: rgba(255,255,255,0.1);
+      border-color: rgba(255,255,255,0.5);
+      transform: translateY(-2px);
+    }
+
+    /* Hero avatar */
+    .hero-visual {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      opacity: 0;
+      animation: fadeIn 1s ease 0.8s forwards;
+    }
+
+    .avatar-wrapper {
+      position: relative;
+      width: 360px;
+      height: 360px;
+    }
+
+    .avatar-ring {
+      position: absolute;
+      inset: -16px;
+      border-radius: 50%;
+      border: 2px dashed rgba(200,169,110,0.35);
+      animation: rotate 20s linear infinite;
+    }
+
+    .avatar-ring-2 {
+      position: absolute;
+      inset: -32px;
+      border-radius: 50%;
+      border: 1px solid rgba(255,255,255,0.08);
+      animation: rotate 30s linear infinite reverse;
+    }
+
+    @keyframes rotate { to { transform: rotate(360deg); } }
+
+    .avatar-circle {
+      width: 360px;
+      height: 360px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, rgba(255,255,255,0.12) 0%, rgba(255,255,255,0.04) 100%);
+      border: 2px solid rgba(255,255,255,0.15);
+      backdrop-filter: blur(10px);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .avatar-initials {
+      font-family: var(--font-display);
+      font-size: 5rem;
+      font-weight: 700;
+      color: rgba(255,255,255,0.9);
+      line-height: 1;
+    }
+
+    .avatar-badge {
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.15em;
+      color: var(--clr-accent);
+      text-transform: uppercase;
+    }
+
+    /* Stats floating cards */
+    .stat-bubble {
+      position: absolute;
+      background: var(--clr-surface);
+      border-radius: var(--radius-md);
+      padding: 14px 18px;
+      box-shadow: var(--shadow-md);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      animation: float 4s ease-in-out infinite;
+    }
+
+    .stat-bubble:nth-child(1) { top: 20px; right: -30px; animation-delay: 0s; }
+    .stat-bubble:nth-child(2) { bottom: 40px; left: -40px; animation-delay: 1.5s; }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50%       { transform: translateY(-10px); }
+    }
+
+    .stat-bubble-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: var(--clr-surface2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1rem;
+      color: var(--clr-primary);
+    }
+
+    .stat-bubble-num {
+      font-family: var(--font-display);
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: var(--clr-text);
+      line-height: 1;
+    }
+
+    .stat-bubble-label {
+      font-size: 0.7rem;
+      color: var(--clr-text-muted);
+      font-weight: 500;
+    }
+
+    /* Scroll hint */
+    .scroll-hint {
+      position: absolute;
+      bottom: 32px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      opacity: 0;
+      animation: fadeIn 1s ease 1.8s forwards;
+    }
+
+    .scroll-hint span {
+      font-size: 0.7rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.4);
+    }
+
+    .scroll-mouse {
+      width: 22px;
+      height: 36px;
+      border: 1.5px solid rgba(255,255,255,0.25);
+      border-radius: 12px;
+      position: relative;
+      display: flex;
+      justify-content: center;
+      padding-top: 6px;
+    }
+
+    .scroll-mouse::after {
+      content: '';
+      width: 3px;
+      height: 8px;
+      background: rgba(255,255,255,0.4);
+      border-radius: 2px;
+      animation: scrollDown 1.5s ease infinite;
+    }
+
+    @keyframes scrollDown {
+      0%   { opacity: 1; transform: translateY(0); }
+      100% { opacity: 0; transform: translateY(12px); }
+    }
+
+    /* ============================
+       ABOUT SECTION
+    ============================ */
+    #about { background: var(--clr-surface); }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.6fr;
+      gap: 80px;
+      align-items: start;
+    }
+
+    .about-card {
+      background: var(--clr-bg);
+      border-radius: var(--radius-lg);
+      padding: 36px;
+      border: 1px solid var(--clr-border);
+      position: sticky;
+      top: 100px;
+    }
+
+    .about-avatar-box {
+      width: 100%;
+      aspect-ratio: 1;
+      max-width: 240px;
+      margin: 0 auto 28px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--clr-primary), var(--clr-accent2));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .about-avatar-box span {
+      font-family: var(--font-display);
+      font-size: 4rem;
+      font-weight: 700;
+      color: #fff;
+    }
+
+    .about-name {
+      font-family: var(--font-display);
+      font-size: 1.4rem;
+      font-weight: 700;
+      text-align: center;
+      color: var(--clr-text);
+      margin-bottom: 4px;
+    }
+
+    .about-role {
+      font-size: 0.85rem;
+      color: var(--clr-primary);
+      text-align: center;
+      font-weight: 500;
+      margin-bottom: 24px;
+    }
+
+    .about-info-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 10px 0;
+      border-bottom: 1px solid var(--clr-border);
+      font-size: 0.875rem;
+    }
+
+    .about-info-row:last-child { border-bottom: none; }
+
+    .about-info-row i {
+      width: 20px;
+      color: var(--clr-primary);
+      flex-shrink: 0;
+    }
+
+    .about-right {}
+
+    .about-text {
+      font-size: 1.05rem;
+      color: var(--clr-text-muted);
+      line-height: 1.9;
+      margin-bottom: 24px;
+    }
+
+    /* Stats grid */
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      margin: 40px 0;
+    }
+
+    .stat-card {
+      background: var(--clr-bg);
+      border: 1px solid var(--clr-border);
+      border-radius: var(--radius-md);
+      padding: 24px 16px;
+      text-align: center;
+      transition: all var(--transition);
+    }
+
+    .stat-card:hover {
+      border-color: var(--clr-primary);
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .stat-card-num {
+      font-family: var(--font-display);
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: var(--clr-primary);
+      line-height: 1;
+      margin-bottom: 6px;
+    }
+
+    .stat-card-label {
+      font-size: 0.8rem;
+      color: var(--clr-text-muted);
+      font-weight: 500;
+    }
+
+    /* ============================
+       QUALIFICATIONS (TIMELINE)
+    ============================ */
+    #qualifications { background: var(--clr-bg); }
+
+    .timeline {
+      position: relative;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .timeline::before {
+      content: '';
+      position: absolute;
+      left: 28px;
+      top: 0;
+      bottom: 0;
+      width: 2px;
+      background: linear-gradient(to bottom, var(--clr-primary), var(--clr-accent));
+    }
+
+    html[dir="rtl"] .timeline::before { left: auto; right: 28px; }
+
+    .tl-item {
+      display: flex;
+      gap: 32px;
+      margin-bottom: 48px;
+      position: relative;
+    }
+
+    .tl-dot-wrap {
+      flex-shrink: 0;
+      width: 58px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .tl-dot {
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background: var(--clr-primary);
+      border: 3px solid var(--clr-bg);
+      box-shadow: 0 0 0 2px var(--clr-primary);
+      flex-shrink: 0;
+      position: relative;
+      z-index: 1;
+      transition: all var(--transition);
+    }
+
+    .tl-item:hover .tl-dot {
+      background: var(--clr-accent);
+      box-shadow: 0 0 0 2px var(--clr-accent);
+    }
+
+    .tl-card {
+      flex: 1;
+      background: var(--clr-surface);
+      border: 1px solid var(--clr-border);
+      border-radius: var(--radius-md);
+      padding: 28px;
+      transition: all var(--transition);
+    }
+
+    .tl-item:hover .tl-card {
+      border-color: var(--clr-primary);
+      box-shadow: var(--shadow-md);
+    }
+
+    .tl-year {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      color: var(--clr-primary);
+      background: var(--clr-surface2);
+      padding: 4px 12px;
+      border-radius: 20px;
+      margin-bottom: 12px;
+    }
+
+    .tl-degree {
+      font-family: var(--font-display);
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: var(--clr-text);
+      margin-bottom: 4px;
+    }
+
+    .tl-institution {
+      font-size: 0.9rem;
+      color: var(--clr-primary);
+      font-weight: 500;
+      margin-bottom: 12px;
+    }
+
+    .tl-thesis {
+      font-size: 0.875rem;
+      color: var(--clr-text-muted);
+      font-style: italic;
+      line-height: 1.6;
+    }
+
+    /* ============================
+       EXPERIENCE
+    ============================ */
+    #experience { background: var(--clr-surface); }
+
+    .exp-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+      gap: 28px;
+    }
+
+    .exp-card {
+      background: var(--clr-bg);
+      border: 1px solid var(--clr-border);
+      border-radius: var(--radius-md);
+      padding: 32px;
+      transition: all var(--transition);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .exp-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 4px;
+      height: 100%;
+      background: linear-gradient(to bottom, var(--clr-primary), var(--clr-accent));
+    }
+
+    html[dir="rtl"] .exp-card::before { left: auto; right: 0; }
+
+    .exp-card:hover {
+      border-color: var(--clr-primary);
+      box-shadow: var(--shadow-md);
+      transform: translateY(-4px);
+    }
+
+    .exp-org {
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--clr-primary);
+      margin-bottom: 8px;
+    }
+
+    .exp-role {
+      font-family: var(--font-display);
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: var(--clr-text);
+      margin-bottom: 6px;
+    }
+
+    .exp-location {
+      font-size: 0.85rem;
+      color: var(--clr-text-muted);
+      margin-bottom: 20px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .exp-responsibilities {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .exp-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 0.875rem;
+      color: var(--clr-text-muted);
+      line-height: 1.6;
+    }
+
+    .exp-item i {
+      color: var(--clr-primary);
+      font-size: 0.6rem;
+      margin-top: 6px;
+      flex-shrink: 0;
+    }
+
+    /* Teaching subjects */
+    .subjects-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 16px;
+    }
+
+    .subject-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 14px;
+      background: var(--clr-surface);
+      border: 1px solid var(--clr-border);
+      border-radius: 20px;
+      font-size: 0.8rem;
+      color: var(--clr-text-muted);
+      font-weight: 500;
+      transition: all var(--transition);
+    }
+
+    .subject-tag:hover {
+      background: var(--clr-primary);
+      color: #fff;
+      border-color: var(--clr-primary);
+    }
+
+    /* ============================
+       TRAINING / CERTIFICATIONS
+    ============================ */
+    #training { background: var(--clr-bg); }
+
+    .cert-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+    }
+
+    .cert-card {
+      background: var(--clr-surface);
+      border: 1px solid var(--clr-border);
+      border-radius: var(--radius-md);
+      padding: 28px 20px;
+      text-align: center;
+      transition: all var(--transition);
+    }
+
+    .cert-card:hover {
+      border-color: var(--clr-accent);
+      box-shadow: var(--shadow-md);
+      transform: translateY(-4px);
+    }
+
+    .cert-icon {
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--clr-primary), var(--clr-accent2));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 16px;
+      font-size: 1.3rem;
+      color: #fff;
+    }
+
+    .cert-name {
+      font-weight: 600;
+      font-size: 0.9rem;
+      color: var(--clr-text);
+      margin-bottom: 4px;
+    }
+
+    .cert-year {
+      font-size: 0.75rem;
+      color: var(--clr-text-muted);
+    }
+
+    /* ============================
+       SKILLS
+    ============================ */
+    #skills { background: var(--clr-surface); }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+    }
+
+    .skills-col-title {
+      font-family: var(--font-display);
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: var(--clr-text);
+      margin-bottom: 28px;
+    }
+
+    .skill-item {
+      margin-bottom: 24px;
+    }
+
+    .skill-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+    }
+
+    .skill-name {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--clr-text);
+    }
+
+    .skill-pct {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--clr-primary);
+    }
+
+    .skill-bar {
+      height: 8px;
+      background: var(--clr-border);
+      border-radius: 4px;
+      overflow: hidden;
+    }
+
+    .skill-fill {
+      height: 100%;
+      border-radius: 4px;
+      background: linear-gradient(90deg, var(--clr-primary), var(--clr-accent2));
+      width: 0;
+      transition: width 1.2s cubic-bezier(0.4,0,0.2,1);
+    }
+
+    html[dir="rtl"] .skill-fill { background: linear-gradient(270deg, var(--clr-primary), var(--clr-accent2)); }
+
+    .skill-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .skill-tag {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 18px;
+      background: var(--clr-bg);
+      border: 1px solid var(--clr-border);
+      border-radius: var(--radius-sm);
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: var(--clr-text);
+      transition: all var(--transition);
+    }
+
+    .skill-tag:hover {
+      border-color: var(--clr-primary);
+      color: var(--clr-primary);
+      background: var(--clr-surface2);
+    }
+
+    .skill-tag i { color: var(--clr-primary); font-size: 1rem; }
+
+    /* ============================
+       RESEARCH
+    ============================ */
+    #research { background: var(--clr-bg); }
+
+    .research-card {
+      max-width: 900px;
+      margin: 0 auto;
+      background: var(--clr-surface);
+      border: 1px solid var(--clr-border);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+    }
+
+    .research-header {
+      background: linear-gradient(135deg, var(--clr-hero-grad1), var(--clr-hero-grad2));
+      padding: 48px 48px 40px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .research-header::after {
+      content: '"';
+      position: absolute;
+      right: 40px;
+      top: 20px;
+      font-family: var(--font-display);
+      font-size: 12rem;
+      color: rgba(255,255,255,0.05);
+      line-height: 1;
+    }
+
+    html[dir="rtl"] .research-header::after { right: auto; left: 40px; }
+
+    .research-label {
+      display: inline-block;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--clr-accent);
+      margin-bottom: 16px;
+    }
+
+    .research-title {
+      font-family: var(--font-display);
+      font-size: clamp(1.3rem, 2.5vw, 1.8rem);
+      font-weight: 700;
+      color: #fff;
+      line-height: 1.4;
+      max-width: 600px;
+    }
+
+    .research-body {
+      padding: 40px 48px;
+    }
+
+    .research-meta {
+      display: flex;
+      gap: 32px;
+      margin-bottom: 28px;
+      flex-wrap: wrap;
+    }
+
+    .research-meta-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.875rem;
+      color: var(--clr-text-muted);
+    }
+
+    .research-meta-item i { color: var(--clr-primary); }
+
+    .research-desc {
+      font-size: 0.975rem;
+      color: var(--clr-text-muted);
+      line-height: 1.9;
+      border-left: 3px solid var(--clr-primary);
+      padding-left: 20px;
+    }
+
+    html[dir="rtl"] .research-desc { border-left: none; border-right: 3px solid var(--clr-primary); padding-left: 0; padding-right: 20px; }
+
+    /* ============================
+       CONTACT
+    ============================ */
+    #contact { background: var(--clr-surface); }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.5fr;
+      gap: 60px;
+      align-items: start;
+    }
+
+    .contact-info h3 {
+      font-family: var(--font-display);
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: var(--clr-text);
+      margin-bottom: 16px;
+    }
+
+    .contact-info p {
+      font-size: 0.975rem;
+      color: var(--clr-text-muted);
+      line-height: 1.8;
+      margin-bottom: 32px;
+    }
+
+    .contact-detail {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+
+    .contact-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: var(--radius-sm);
+      background: var(--clr-surface2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1rem;
+      color: var(--clr-primary);
+      flex-shrink: 0;
+    }
+
+    .contact-detail-label {
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--clr-text-muted);
+      margin-bottom: 2px;
+    }
+
+    .contact-detail-val {
+      font-size: 0.95rem;
+      color: var(--clr-text);
+      font-weight: 500;
+    }
+
+    .social-row {
+      display: flex;
+      gap: 12px;
+      margin-top: 32px;
+    }
+
+    .social-btn {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: var(--clr-surface2);
+      border: 1px solid var(--clr-border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.95rem;
+      color: var(--clr-text-muted);
+      transition: all var(--transition);
+    }
+
+    .social-btn:hover {
+      background: var(--clr-primary);
+      color: #fff;
+      border-color: var(--clr-primary);
+      transform: translateY(-3px);
+    }
+
+    /* Contact form */
+    .contact-form {
+      background: var(--clr-bg);
+      border: 1px solid var(--clr-border);
+      border-radius: var(--radius-lg);
+      padding: 40px;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--clr-text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 8px;
+    }
+
+    .form-group input,
+    .form-group textarea,
+    .form-group select {
+      width: 100%;
+      padding: 12px 16px;
+      background: var(--clr-surface);
+      border: 1.5px solid var(--clr-border);
+      border-radius: var(--radius-sm);
+      font-family: inherit;
+      font-size: 0.9rem;
+      color: var(--clr-text);
+      transition: border-color var(--transition);
+      outline: none;
+    }
+
+    .form-group input:focus,
+    .form-group textarea:focus {
+      border-color: var(--clr-primary);
+      box-shadow: 0 0 0 3px rgba(29,122,95,0.1);
+    }
+
+    .form-group textarea { min-height: 130px; resize: vertical; }
+
+    .form-submit {
+      width: 100%;
+      padding: 14px;
+      background: linear-gradient(135deg, var(--clr-primary), var(--clr-accent2));
+      color: #fff;
+      font-weight: 600;
+      font-size: 0.95rem;
+      border-radius: var(--radius-sm);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      transition: all var(--transition);
+    }
+
+    .form-submit:hover {
+      opacity: 0.9;
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+    }
+
+    /* Map placeholder */
+    .map-placeholder {
+      margin-top: 40px;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      height: 220px;
+      background: var(--clr-surface2);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      border: 1px solid var(--clr-border);
+      color: var(--clr-text-muted);
+      font-size: 0.9rem;
+    }
+
+    .map-placeholder i { font-size: 2rem; color: var(--clr-primary); }
+
+    /* ============================
+       REFERENCES
+    ============================ */
+    #references { background: var(--clr-bg); }
+
+    .ref-card {
+      max-width: 500px;
+      background: var(--clr-surface);
+      border: 1px solid var(--clr-border);
+      border-radius: var(--radius-md);
+      padding: 32px;
+      display: flex;
+      align-items: flex-start;
+      gap: 20px;
+      transition: all var(--transition);
+    }
+
+    .ref-card:hover {
+      border-color: var(--clr-primary);
+      box-shadow: var(--shadow-md);
+    }
+
+    .ref-avatar {
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--clr-primary), var(--clr-accent));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-display);
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: #fff;
+      flex-shrink: 0;
+    }
+
+    .ref-name {
+      font-family: var(--font-display);
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--clr-text);
+      margin-bottom: 4px;
+    }
+
+    .ref-title {
+      font-size: 0.875rem;
+      color: var(--clr-primary);
+      font-weight: 500;
+    }
+
+    /* ============================
+       FOOTER
+    ============================ */
+    footer {
+      background: var(--clr-hero-grad1);
+      color: rgba(255,255,255,0.7);
+      padding: 60px 0 32px;
+    }
+
+    .footer-top {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      gap: 60px;
+      padding-bottom: 40px;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+      margin-bottom: 32px;
+    }
+
+    .footer-brand p {
+      font-family: var(--font-display);
+      font-size: 1.4rem;
+      color: #fff;
+      margin-bottom: 12px;
+    }
+
+    .footer-brand small {
+      font-size: 0.85rem;
+      line-height: 1.7;
+    }
+
+    .footer-col h4 {
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--clr-accent);
+      margin-bottom: 16px;
+    }
+
+    .footer-col a {
+      display: block;
+      font-size: 0.875rem;
+      color: rgba(255,255,255,0.6);
+      margin-bottom: 10px;
+      transition: color var(--transition);
+    }
+
+    .footer-col a:hover { color: #fff; }
+
+    .footer-bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.8rem;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .back-to-top {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.08);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: rgba(255,255,255,0.7);
+      transition: all var(--transition);
+    }
+
+    .back-to-top:hover {
+      background: var(--clr-accent);
+      color: #1a2e26;
+    }
+
+    /* ============================
+       SCROLL ANIMATIONS
+    ============================ */
+    .reveal {
+      opacity: 0;
+      transform: translateY(32px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .reveal-left {
+      opacity: 0;
+      transform: translateX(-32px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+
+    .reveal-left.visible { opacity: 1; transform: translateX(0); }
+
+    .reveal-right {
+      opacity: 0;
+      transform: translateX(32px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+
+    .reveal-right.visible { opacity: 1; transform: translateX(0); }
+
+    /* Stagger delays */
+    .stagger > *:nth-child(1) { transition-delay: 0.05s; }
+    .stagger > *:nth-child(2) { transition-delay: 0.12s; }
+    .stagger > *:nth-child(3) { transition-delay: 0.19s; }
+    .stagger > *:nth-child(4) { transition-delay: 0.26s; }
+    .stagger > *:nth-child(5) { transition-delay: 0.33s; }
+    .stagger > *:nth-child(6) { transition-delay: 0.40s; }
+    .stagger > *:nth-child(7) { transition-delay: 0.47s; }
+
+    /* ============================
+       KEYFRAMES
+    ============================ */
+    @keyframes fadeUp {
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeIn {
+      to { opacity: 1; }
+    }
+
+    /* ============================
+       RESPONSIVE
+    ============================ */
+    @media (max-width: 1024px) {
+      .hero-content { grid-template-columns: 1fr; gap: 48px; text-align: center; }
+      .hero-eyebrow { justify-content: center; }
+      .hero-btns { justify-content: center; }
+      .hero-desc { margin: 0 auto 40px; }
+      .hero-visual { order: -1; }
+      .avatar-wrapper { width: 260px; height: 260px; }
+      .avatar-circle { width: 260px; height: 260px; }
+      .stat-bubble:nth-child(1) { top: 10px; right: -10px; }
+      .stat-bubble:nth-child(2) { bottom: 20px; left: -20px; }
+      .about-grid { grid-template-columns: 1fr; }
+      .about-card { position: static; }
+      .skills-grid { grid-template-columns: 1fr; }
+      .contact-grid { grid-template-columns: 1fr; }
+      .footer-top { grid-template-columns: 1fr 1fr; }
+    }
+
+    @media (max-width: 768px) {
+      section { padding: 72px 0; }
+      .nav-links { display: none; }
+      .hamburger { display: flex; }
+      .mobile-menu { display: flex; }
+      .hero-name { font-size: 2.2rem; }
+      .stats-grid { grid-template-columns: 1fr 1fr; }
+      .exp-grid { grid-template-columns: 1fr; }
+      .form-row { grid-template-columns: 1fr; }
+      .contact-form { padding: 28px; }
+      .footer-top { grid-template-columns: 1fr; gap: 32px; }
+      .footer-bottom { flex-direction: column; text-align: center; }
+      .research-body, .research-header { padding: 28px; }
+    }
+
+    @media (max-width: 480px) {
+      .hero-btns { flex-direction: column; align-items: center; }
+      .btn-primary, .btn-secondary { width: 100%; justify-content: center; }
+      .stats-grid { grid-template-columns: 1fr; }
+      .cert-grid { grid-template-columns: 1fr 1fr; }
+      .timeline::before { left: 20px; }
+      html[dir="rtl"] .timeline::before { left: auto; right: 20px; }
+      .tl-dot-wrap { width: 42px; }
+    }
+
+    /* ============================
+       RTL OVERRIDES
+    ============================ */
+    html[dir="rtl"] {
+      text-align: right;
+    }
+
+    html[dir="rtl"] .hero-eyebrow { flex-direction: row-reverse; }
+    html[dir="rtl"] .exp-item { flex-direction: row-reverse; text-align: right; }
+    html[dir="rtl"] .about-info-row { flex-direction: row; }
+    html[dir="rtl"] .contact-detail { flex-direction: row; }
+    html[dir="rtl"] .research-desc { direction: rtl; }
+    html[dir="rtl"] .tl-item { flex-direction: row-reverse; }
+    html[dir="rtl"] .skill-fill { margin-left: auto; }
+    html[dir="rtl"] .hero-btns { flex-direction: row-reverse; }
+    html[dir="rtl"] .nav-links { flex-direction: row-reverse; }
+    html[dir="rtl"] .footer-bottom { flex-direction: row-reverse; }
+    html[dir="rtl"] .footer-col a { text-align: right; }
+    html[dir="rtl"] .footer-brand { text-align: right; }
+
+    /* ============================
+       UTILITY
+    ============================ */
+    .text-center { text-align: center; }
+    .mb-0 { margin-bottom: 0; }
+    .section-header { margin-bottom: 64px; }
+  </style>
+</head>
+
+<body>
+
+  <!-- ======= LOADER ======= -->
+  <div id="loader" role="status" aria-label="Loading">
+    <div class="loader-icon"></div>
+    <div class="loader-text">Dr. Rehab Elsiddig</div>
+  </div>
+
+  <!-- ======= MOBILE MENU ======= -->
+  <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile navigation">
+    <a href="#about"          class="mobile-nav-link" data-en="About"           data-ar="عن الدكتورة">About</a>
+    <a href="#qualifications" class="mobile-nav-link" data-en="Qualifications"  data-ar="المؤهلات">Qualifications</a>
+    <a href="#experience"     class="mobile-nav-link" data-en="Experience"      data-ar="الخبرات">Experience</a>
+    <a href="#training"       class="mobile-nav-link" data-en="Training"        data-ar="التدريب">Training</a>
+    <a href="#skills"         class="mobile-nav-link" data-en="Skills"          data-ar="المهارات">Skills</a>
+    <a href="#research"       class="mobile-nav-link" data-en="Research"        data-ar="البحث">Research</a>
+    <a href="#contact"        class="mobile-nav-link" data-en="Contact"         data-ar="تواصل">Contact</a>
+  </nav>
+
+  <!-- ======= NAVBAR ======= -->
+  <header id="navbar" role="banner">
+    <div class="container nav-inner">
+      <a href="#hero" class="nav-logo" aria-label="Home">Dr. Rehab Elsiddig</a>
+
+      <ul class="nav-links" role="list">
+        <li><a href="#about"          class="nav-link" data-en="About"          data-ar="عن الدكتورة">About</a></li>
+        <li><a href="#qualifications" class="nav-link" data-en="Qualifications" data-ar="المؤهلات">Qualifications</a></li>
+        <li><a href="#experience"     class="nav-link" data-en="Experience"     data-ar="الخبرات">Experience</a></li>
+        <li><a href="#skills"         class="nav-link" data-en="Skills"         data-ar="المهارات">Skills</a></li>
+        <li><a href="#research"       class="nav-link" data-en="Research"       data-ar="البحث">Research</a></li>
+        <li><a href="#contact"        class="nav-link" data-en="Contact"        data-ar="تواصل">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="btn-icon theme-toggle" id="themeToggle" aria-label="Toggle dark mode" title="Toggle theme">
+          <i class="fas fa-moon" id="themeIcon"></i>
+        </button>
+        <button class="btn-icon lang-btn" id="langToggle" aria-label="Switch language">EN</button>
+        <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ======= HERO ======= -->
+  <section id="hero" aria-label="Introduction">
+    <div class="hero-bg-circle"></div>
+    <div class="hero-bg-circle"></div>
+    <div class="hero-bg-circle"></div>
+    <div class="hero-grain"></div>
+
+    <div class="container hero-content">
+      <div class="hero-text">
+        <div class="hero-eyebrow">
+          <div class="hero-eyebrow-line"></div>
+          <span data-en="Nutrition Specialist · Sudan" data-ar="أخصائية التغذية · السودان">Nutrition Specialist · Sudan</span>
+        </div>
+
+        <h1 class="hero-name" data-en="Dr. Rehab Elsiddig Ahmed Mustafa" data-ar="د. رحاب الصديق أحمد مصطفى">
+          Dr. Rehab Elsiddig<br>Ahmed Mustafa
+        </h1>
+
+        <div class="hero-title-wrap">
+          <span class="hero-title-typed" id="typedText" aria-live="polite"></span><span class="cursor-blink" aria-hidden="true"></span>
+        </div>
+
+        <p class="hero-desc"
+           data-en="A dedicated Sudanese Nutrition Specialist with over 20 years of experience in clinical nutrition, community health, therapeutic care, and humanitarian programs across Sudan."
+           data-ar="أخصائية تغذية سودانية متفانية تتمتع بخبرة تزيد على 20 عامًا في التغذية الإكلينيكية وصحة المجتمع والرعاية العلاجية والبرامج الإنسانية في السودان.">
+          A dedicated Sudanese Nutrition Specialist with over 20 years of experience in clinical nutrition, community health, therapeutic care, and humanitarian programs across Sudan.
+        </p>
+
+        <div class="hero-btns">
+          <a href="#" class="btn-primary" download aria-label="Download CV"
+             data-en-text="Download CV" data-ar-text="تحميل السيرة الذاتية">
+            <i class="fas fa-download"></i>
+            <span data-en="Download CV" data-ar="تحميل السيرة الذاتية">Download CV</span>
+          </a>
+          <a href="#contact" class="btn-secondary" aria-label="Contact Dr. Rehab">
+            <i class="fas fa-envelope"></i>
+            <span data-en="Contact Me" data-ar="تواصل معي">Contact Me</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="avatar-wrapper">
+          <div class="avatar-ring"></div>
+          <div class="avatar-ring-2"></div>
+          <div class="avatar-circle">
+            <span class="avatar-initials">RE</span>
+            <span class="avatar-badge">PhD · MSc · BSc</span>
+          </div>
+
+          <!-- Floating stat bubbles -->
+          <div class="stat-bubble">
+            <div class="stat-bubble-icon"><i class="fas fa-calendar-check"></i></div>
+            <div>
+              <div class="stat-bubble-num">20+</div>
+              <div class="stat-bubble-label" data-en="Years Exp." data-ar="سنة خبرة">Years Exp.</div>
+            </div>
+          </div>
+          <div class="stat-bubble">
+            <div class="stat-bubble-icon"><i class="fas fa-graduation-cap"></i></div>
+            <div>
+              <div class="stat-bubble-num">PhD</div>
+              <div class="stat-bubble-label" data-en="Community Health" data-ar="صحة المجتمع">Community Health</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-hint" aria-hidden="true">
+      <span>Scroll</span>
+      <div class="scroll-mouse"></div>
+    </div>
+  </section>
+
+  <!-- ======= ABOUT ======= -->
+  <section id="about" aria-labelledby="about-heading">
+    <div class="container">
+      <div class="about-grid">
+
+        <!-- Left card -->
+        <div class="about-card reveal-left">
+          <div class="about-avatar-box">
+            <span>RE</span>
+          </div>
+          <div class="about-name" data-en="Dr. Rehab Elsiddig" data-ar="د. رحاب الصديق">Dr. Rehab Elsiddig</div>
+          <div class="about-role" data-en="Nutrition Specialist & Community Health Researcher" data-ar="أخصائية تغذية وباحثة صحة مجتمعية">Nutrition Specialist & Community Health Researcher</div>
+
+          <div class="about-info-row">
+            <i class="fas fa-map-marker-alt"></i>
+            <span data-en="Wad Medani, Gezira, Sudan" data-ar="ود مدني، ولاية الجزيرة، السودان">Wad Medani, Gezira, Sudan</span>
+          </div>
+          <div class="about-info-row">
+            <i class="fas fa-phone"></i>
+            <span>+249 118 704 835</span>
+          </div>
+          <div class="about-info-row">
+            <i class="fas fa-envelope"></i>
+            <span>rehabelsiddig@gmail.com</span>
+          </div>
+          <div class="about-info-row">
+            <i class="fas fa-globe"></i>
+            <span data-en="English · Arabic" data-ar="الإنجليزية · العربية">English · Arabic</span>
+          </div>
+          <div class="about-info-row">
+            <i class="fas fa-university"></i>
+            <span data-en="University of Gezira" data-ar="جامعة الجزيرة">University of Gezira</span>
+          </div>
+        </div>
+
+        <!-- Right content -->
+        <div class="about-right">
+          <div class="section-header reveal">
+            <div class="section-label" data-en="About Me" data-ar="عن الدكتورة">About Me</div>
+            <h2 class="section-title" id="about-heading"
+                data-en="Dedicated to Nutrition, Health & Community"
+                data-ar="متفانية في خدمة التغذية والصحة والمجتمع">
+              Dedicated to Nutrition, Health & Community
+            </h2>
+          </div>
+
+          <p class="about-text reveal"
+             data-en="Dr. Rehab Elsiddig Ahmed Mustafa is a distinguished Sudanese Nutrition Specialist with extensive experience spanning clinical nutrition, therapeutic nutrition, community health, academic education, and emergency humanitarian programs."
+             data-ar="الدكتورة رحاب الصديق أحمد مصطفى أخصائية تغذية سودانية بارزة تتمتع بخبرة واسعة تشمل التغذية الإكلينيكية والعلاجية وصحة المجتمع والتعليم الأكاديمي والبرامج الإنسانية الطارئة.">
+            Dr. Rehab Elsiddig Ahmed Mustafa is a distinguished Sudanese Nutrition Specialist with extensive experience spanning clinical nutrition, therapeutic nutrition, community health, academic education, and emergency humanitarian programs.
+          </p>
+
+          <p class="about-text reveal"
+             data-en="With over 20 years of dedicated service across hospitals, universities, and leading humanitarian organizations, she has made a profound impact on nutritional health outcomes for women, children, and vulnerable communities across Gezira State and beyond."
+             data-ar="على مدار أكثر من 20 عامًا من الخدمة المتواصلة في المستشفيات والجامعات والمنظمات الإنسانية الرائدة، أحدثت أثرًا بالغًا في مخرجات الصحة الغذائية للنساء والأطفال والمجتمعات الهشة في ولاية الجزيرة وخارجها.">
+            With over 20 years of dedicated service across hospitals, universities, and leading humanitarian organizations, she has made a profound impact on nutritional health outcomes for women, children, and vulnerable communities across Gezira State and beyond.
+          </p>
+
+          <p class="about-text reveal"
+             data-en="She holds a PhD in Community Health from the University of Gezira, with her doctoral research focusing on the transformative effect of nutritional education for pregnant women with diabetes — a critical public health challenge in Sudan."
+             data-ar="تحمل الدكتورة رحاب شهادة الدكتوراه في صحة المجتمع من جامعة الجزيرة، وكان بحثها الدكتوراهي يركز على الأثر التحويلي للتثقيف الغذائي لدى النساء الحوامل المصابات بالسكري.">
+            She holds a PhD in Community Health from the University of Gezira, with her doctoral research focusing on the transformative effect of nutritional education for pregnant women with diabetes — a critical public health challenge in Sudan.
+          </p>
+
+          <!-- Stats -->
+          <div class="stats-grid stagger">
+            <div class="stat-card reveal">
+              <div class="stat-card-num" data-count="20">0</div>
+              <div class="stat-card-label" data-en="Years of Experience" data-ar="سنوات خبرة">Years of Experience</div>
+            </div>
+            <div class="stat-card reveal">
+              <div class="stat-card-num" data-count="3">0</div>
+              <div class="stat-card-label" data-en="Academic Degrees" data-ar="شهادات أكاديمية">Academic Degrees</div>
+            </div>
+            <div class="stat-card reveal">
+              <div class="stat-card-num" data-count="7">0</div>
+              <div class="stat-card-label" data-en="Certifications" data-ar="شهادات تدريبية">Certifications</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= QUALIFICATIONS ======= -->
+  <section id="qualifications" aria-labelledby="qual-heading">
+    <div class="container">
+      <div class="section-header text-center reveal">
+        <div class="section-label" data-en="Education" data-ar="التعليم">Education</div>
+        <h2 class="section-title" id="qual-heading"
+            data-en="Academic Qualifications"
+            data-ar="المؤهلات الأكاديمية">Academic Qualifications</h2>
+        <p class="section-sub" style="margin:0 auto"
+           data-en="A strong academic foundation across nutrition, health education, and family sciences."
+           data-ar="أساس أكاديمي متين يشمل التغذية والتثقيف الصحي وعلوم الأسرة.">
+          A strong academic foundation across nutrition, health education, and family sciences.
+        </p>
+      </div>
+
+      <div class="timeline">
+        <!-- PhD -->
+        <div class="tl-item reveal">
+          <div class="tl-dot-wrap">
+            <div class="tl-dot"></div>
+          </div>
+          <div class="tl-card">
+            <span class="tl-year">2021</span>
+            <div class="tl-degree" data-en="PhD in Community Health" data-ar="دكتوراه في صحة المجتمع">PhD in Community Health</div>
+            <div class="tl-institution" data-en="University of Gezira, Sudan" data-ar="جامعة الجزيرة، السودان">University of Gezira, Sudan</div>
+            <p class="tl-thesis"
+               data-en="Thesis: &quot;The Effect of Nutritional Education in Improving KAP for Pregnant Women with Diabetes&quot;"
+               data-ar="أطروحة: &quot;أثر التثقيف الغذائي في تحسين المعارف والمواقف والممارسات لدى الحوامل المصابات بالسكري&quot;">
+              Thesis: "The Effect of Nutritional Education in Improving KAP for Pregnant Women with Diabetes"
+            </p>
+          </div>
+        </div>
+
+        <!-- MSc -->
+        <div class="tl-item reveal">
+          <div class="tl-dot-wrap">
+            <div class="tl-dot"></div>
+          </div>
+          <div class="tl-card">
+            <span class="tl-year">2014</span>
+            <div class="tl-degree" data-en="MSc in Health Education" data-ar="ماجستير في التثقيف الصحي">MSc in Health Education</div>
+            <div class="tl-institution" data-en="University of Gezira, Sudan" data-ar="جامعة الجزيرة، السودان">University of Gezira, Sudan</div>
+          </div>
+        </div>
+
+        <!-- BSc -->
+        <div class="tl-item reveal">
+          <div class="tl-dot-wrap">
+            <div class="tl-dot"></div>
+          </div>
+          <div class="tl-card">
+            <span class="tl-year">2003</span>
+            <div class="tl-degree" data-en="BSc in Education & Family Sciences" data-ar="بكالوريوس التعليم وعلوم الأسرة">BSc in Education & Family Sciences</div>
+            <div class="tl-institution" data-en="Omdurman Islamic University, Sudan" data-ar="جامعة أم درمان الإسلامية، السودان">Omdurman Islamic University, Sudan</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= EXPERIENCE ======= -->
+  <section id="experience" aria-labelledby="exp-heading">
+    <div class="container">
+      <div class="section-header text-center reveal">
+        <div class="section-label" data-en="Career" data-ar="المسيرة المهنية">Career</div>
+        <h2 class="section-title" id="exp-heading"
+            data-en="Professional Experience"
+            data-ar="الخبرة المهنية">Professional Experience</h2>
+        <p class="section-sub" style="margin:0 auto"
+           data-en="Over two decades of impactful service across hospitals, humanitarian organizations, and academia."
+           data-ar="أكثر من عقدين من الخدمة المؤثرة في المستشفيات والمنظمات الإنسانية والأوساط الأكاديمية.">
+          Over two decades of impactful service across hospitals, humanitarian organizations, and academia.
+        </p>
+      </div>
+
+      <div class="exp-grid stagger">
+
+        <!-- PUI -->
+        <div class="exp-card reveal">
+          <div class="exp-org">Première Urgence Internationale (PUI)</div>
+          <div class="exp-role" data-en="Nutrition Officer" data-ar="مسؤولة تغذية">Nutrition Officer</div>
+          <div class="exp-location"><i class="fas fa-map-marker-alt"></i>
+            <span data-en="Gezira State, Sudan" data-ar="ولاية الجزيرة، السودان">Gezira State, Sudan</span>
+          </div>
+          <div class="exp-responsibilities">
+            <div class="exp-item"><i class="fas fa-circle"></i>
+              <span data-en="Community-based nutrition activities and outreach" data-ar="أنشطة التغذية المجتمعية والتوعية">Community-based nutrition activities and outreach</span>
+            </div>
+            <div class="exp-item"><i class="fas fa-circle"></i>
+              <span data-en="Emergency nutrition programs management" data-ar="إدارة برامج التغذية الطارئة">Emergency nutrition programs management</span>
+            </div>
+            <div class="exp-item"><i class="fas fa-circle"></i>
+              <span data-en="Nutritional supplement distribution and monitoring" data-ar="توزيع ومتابعة المكملات الغذائية">Nutritional supplement distribution and monitoring</span>
+            </div>
+            <div class="exp-item"><i class="fas fa-circle"></i>
+              <span data-en="Beneficiary identification and case management" data-ar="تحديد المستفيدين وإدارة الحالات">Beneficiary identification and case management</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Relief International -->
+        <div class="exp-card reveal">
+          <div class="exp-org">Relief International</div>
+          <div class="exp-role" data-en="Nutritionist – Mobile Clinic" data-ar="أخصائية تغذية – عيادة متنقلة">Nutritionist – Mobile Clinic</div>
+          <div class="exp-location"><i class="fas fa-map-marker-alt"></i>
+            <span data-en="Remote areas, Gezira State" data-ar="مناطق نائية، ولاية الجزيرة">Remote areas, Gezira State</span>
+          </div>
+          <div class="exp-responsibilities">
+            <div class="exp-item"><i class="fas fa-circle"></i>
+              <span data-en="Therapeutic feeding center management" data-ar="إدارة مراكز التغذية العلاجية">Therapeutic feeding center management</span>
+            </div>
+            <div class="exp-item"><i class="fas fa-circle"></i>
+              <span data-en="Nutrition assessment in remote and underserved areas" data-ar="تقييم التغذية في المناطق النائية">Nutrition assessment in remote and underserved areas</span>
+            </div>
+            <div class="exp-item"><i class="fas fa-circle"></i>
+              <span data-en="Malnutrition screening and referral" data-ar="فرز حالات سوء التغذية والإحالة">Malnutrition screening and referral</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Lecturer -->
+        <div class="exp-card reveal">
+          <div class="exp-org" data-en="Academic Institution" data-ar="مؤسسة أكاديمية">Academic Institution</div>
+          <div class="exp-role" data-en="Lecturer & Academic Instructor" data-ar="محاضرة وأستاذة أكاديمية">Lecturer & Academic Instructor</div>
+          <div class="exp-location"><i class="fas fa-university"></i>
+            <span data-en="Sudan" data-ar="السودان">Sudan</span>
+          </div>
+          <p style="font-size:0.875rem;color:var(--clr-text-muted);margin-bottom:14px;"
+             data-en="Taught undergraduate and postgraduate courses including:"
+             data-ar="دروس ممنوحة للطلاب على المستوى الجامعي وما بعد الجامعي تشمل:">
+            Taught undergraduate and postgraduate courses including:
+          </p>
+          <div class="subjects-wrap">
+            <span class="subject-tag" data-en="Therapeutic Nutrition"   data-ar="التغذية العلاجية">Therapeutic Nutrition</span>
+            <span class="subject-tag" data-en="Community Health"        data-ar="صحة المجتمع">Community Health</span>
+            <span class="subject-tag" data-en="Nutritional Assessment"  data-ar="تقييم التغذية">Nutritional Assessment</span>
+            <span class="subject-tag" data-en="Primary Health Care"     data-ar="الرعاية الصحية الأولية">Primary Health Care</span>
+            <span class="subject-tag" data-en="Food Preparation"        data-ar="إعداد الطعام">Food Preparation</span>
+            <span class="subject-tag" data-en="Family Sciences"         data-ar="علوم الأسرة">Family Sciences</span>
+          </div>
+        </div>
+
+        <!-- Ministry of Health -->
+        <div class="exp-card reveal">
+          <div class="exp-org" data-en="Ministry of Health – Gezira State" data-ar="وزارة الصحة – ولاية الجزيرة">Ministry of Health – Gezira State</div>
+          <div class="exp-role" data-en="Nutritionist" data-ar="أخصائية تغذية">Nutritionist</div>
+          <div class="exp-location"><i class="fas fa-calendar"></i>
+            <span data-en="Since 2006" data-ar="منذ عام 2006">Since 2006</span>
+          </div>
+          <div class="exp-responsibilities">
+            <div class="exp-item"><i class="fas fa-circle"></i>
+              <span data-en="Heart Center – Wad Medani" data-ar="مركز القلب – ود مدني">Heart Center – Wad Medani</span>
+            </div>
+            <div class="exp-item"><i class="fas fa-circle"></i>
+              <span data-en="Obstetrics & Gynecology Hospital" data-ar="مستشفى الولادة وأمراض النساء">Obstetrics & Gynecology Hospital</span>
+            </div>
+            <div class="exp-item"><i class="fas fa-circle"></i>
+              <span data-en="Pediatric Hospital – Al Hassahisa" data-ar="مستشفى الأطفال – الحصاحيصا">Pediatric Hospital – Al Hassahisa</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= TRAINING & CERTIFICATIONS ======= -->
+  <section id="training" aria-labelledby="train-heading">
+    <div class="container">
+      <div class="section-header text-center reveal">
+        <div class="section-label" data-en="Professional Development" data-ar="التطوير المهني">Professional Development</div>
+        <h2 class="section-title" id="train-heading"
+            data-en="Training & Certifications"
+            data-ar="التدريب والشهادات">Training & Certifications</h2>
+      </div>
+
+      <div class="cert-grid stagger">
+        <div class="cert-card reveal">
+          <div class="cert-icon"><i class="fas fa-certificate"></i></div>
+          <div class="cert-name">ISO 22000</div>
+          <div class="cert-year" data-en="Food Safety Management" data-ar="إدارة سلامة الغذاء">Food Safety Management</div>
+        </div>
+        <div class="cert-card reveal">
+          <div class="cert-icon"><i class="fas fa-award"></i></div>
+          <div class="cert-name">ISO 9001</div>
+          <div class="cert-year" data-en="Quality Management System" data-ar="نظام إدارة الجودة">Quality Management System</div>
+        </div>
+        <div class="cert-card reveal">
+          <div class="cert-icon"><i class="fas fa-child"></i></div>
+          <div class="cert-name">CMAM</div>
+          <div class="cert-year" data-en="Community-Based Management of Acute Malnutrition" data-ar="الإدارة المجتمعية للسوء الحاد في التغذية">CMAM Training</div>
+        </div>
+        <div class="cert-card reveal">
+          <div class="cert-icon"><i class="fas fa-baby"></i></div>
+          <div class="cert-name" data-en="Infant Feeding Counseling" data-ar="إرشاد تغذية الرضع">Infant Feeding</div>
+          <div class="cert-year" data-en="Breastfeeding & Complementary Feeding" data-ar="الرضاعة الطبيعية والتغذية التكميلية">Counseling Certification</div>
+        </div>
+        <div class="cert-card reveal">
+          <div class="cert-icon"><i class="fas fa-heartbeat"></i></div>
+          <div class="cert-name" data-en="Diabetes Management" data-ar="إدارة السكري">Diabetes Management</div>
+          <div class="cert-year" data-en="Clinical Nutrition for Diabetics" data-ar="التغذية الإكلينيكية لمرضى السكري">Certified Training</div>
+        </div>
+        <div class="cert-card reveal">
+          <div class="cert-icon"><i class="fas fa-shield-virus"></i></div>
+          <div class="cert-name" data-en="Infection Control" data-ar="مكافحة العدوى">Infection Control</div>
+          <div class="cert-year" data-en="Hospital Infection Prevention" data-ar="الوقاية من عدوى المستشفيات">Certified Training</div>
+        </div>
+        <div class="cert-card reveal">
+          <div class="cert-icon"><i class="fas fa-tasks"></i></div>
+          <div class="cert-name" data-en="Quality Management" data-ar="إدارة الجودة">Quality Management</div>
+          <div class="cert-year" data-en="Healthcare Quality Systems" data-ar="أنظمة جودة الرعاية الصحية">Certified Training</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= SKILLS ======= -->
+  <section id="skills" aria-labelledby="skills-heading">
+    <div class="container">
+      <div class="section-header text-center reveal">
+        <div class="section-label" data-en="Expertise" data-ar="الخبرات">Expertise</div>
+        <h2 class="section-title" id="skills-heading"
+            data-en="Core Skills & Competencies"
+            data-ar="المهارات والكفاءات الجوهرية">Core Skills & Competencies</h2>
+      </div>
+
+      <div class="skills-grid">
+        <!-- Technical skills -->
+        <div class="reveal">
+          <h3 class="skills-col-title" data-en="Technical Skills" data-ar="المهارات التقنية">Technical Skills</h3>
+          <div class="skill-item">
+            <div class="skill-header">
+              <span class="skill-name" data-en="Clinical Nutrition"    data-ar="التغذية الإكلينيكية">Clinical Nutrition</span>
+              <span class="skill-pct">95%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="95"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-header">
+              <span class="skill-name" data-en="Therapeutic Nutrition"  data-ar="التغذية العلاجية">Therapeutic Nutrition</span>
+              <span class="skill-pct">92%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="92"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-header">
+              <span class="skill-name" data-en="Community Health"       data-ar="صحة المجتمع">Community Health</span>
+              <span class="skill-pct">90%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-header">
+              <span class="skill-name" data-en="Nutrition Assessment"   data-ar="تقييم التغذية">Nutrition Assessment</span>
+              <span class="skill-pct">88%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-header">
+              <span class="skill-name" data-en="Health Education"       data-ar="التثقيف الصحي">Health Education</span>
+              <span class="skill-pct">93%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="93"></div></div>
+          </div>
+        </div>
+
+        <!-- Soft skills -->
+        <div class="reveal">
+          <h3 class="skills-col-title" data-en="Professional Skills" data-ar="المهارات المهنية">Professional Skills</h3>
+          <div class="skill-tags">
+            <div class="skill-tag"><i class="fas fa-users"></i>
+              <span data-en="Teamwork & Collaboration" data-ar="العمل الجماعي">Teamwork & Collaboration</span>
+            </div>
+            <div class="skill-tag"><i class="fas fa-comments"></i>
+              <span data-en="Communication" data-ar="التواصل">Communication</span>
+            </div>
+            <div class="skill-tag"><i class="fas fa-laptop"></i>
+              <span data-en="Computer Skills" data-ar="مهارات الحاسوب">Computer Skills</span>
+            </div>
+            <div class="skill-tag"><i class="fas fa-language"></i>
+              <span data-en="Arabic (Native)" data-ar="العربية (اللغة الأم)">Arabic (Native)</span>
+            </div>
+            <div class="skill-tag"><i class="fas fa-language"></i>
+              <span data-en="English (Proficient)" data-ar="الإنجليزية (متقن)">English (Proficient)</span>
+            </div>
+            <div class="skill-tag"><i class="fas fa-chart-bar"></i>
+              <span data-en="Research & Analysis" data-ar="البحث والتحليل">Research & Analysis</span>
+            </div>
+            <div class="skill-tag"><i class="fas fa-hands-helping"></i>
+              <span data-en="Humanitarian Work" data-ar="العمل الإنساني">Humanitarian Work</span>
+            </div>
+            <div class="skill-tag"><i class="fas fa-chalkboard-teacher"></i>
+              <span data-en="Academic Teaching" data-ar="التدريس الأكاديمي">Academic Teaching</span>
+            </div>
+            <div class="skill-tag"><i class="fas fa-project-diagram"></i>
+              <span data-en="Project Management" data-ar="إدارة المشاريع">Project Management</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= RESEARCH ======= -->
+  <section id="research" aria-labelledby="res-heading">
+    <div class="container">
+      <div class="section-header text-center reveal">
+        <div class="section-label" data-en="Academic Research" data-ar="البحث العلمي">Academic Research</div>
+        <h2 class="section-title" id="res-heading"
+            data-en="Research & Publications"
+            data-ar="الأبحاث والمنشورات">Research & Publications</h2>
+      </div>
+
+      <div class="research-card reveal">
+        <div class="research-header">
+          <div class="research-label" data-en="PhD Dissertation · 2021" data-ar="أطروحة الدكتوراه · 2021">PhD Dissertation · 2021</div>
+          <h3 class="research-title"
+              data-en="The Effect of Nutritional Education in Improving KAP for Pregnant Women with Diabetes"
+              data-ar="أثر التثقيف الغذائي في تحسين المعارف والمواقف والممارسات لدى الحوامل المصابات بالسكري">
+            The Effect of Nutritional Education in Improving KAP for Pregnant Women with Diabetes
+          </h3>
+        </div>
+        <div class="research-body">
+          <div class="research-meta">
+            <div class="research-meta-item"><i class="fas fa-university"></i>
+              <span data-en="University of Gezira" data-ar="جامعة الجزيرة">University of Gezira</span>
+            </div>
+            <div class="research-meta-item"><i class="fas fa-calendar"></i>
+              <span>2021</span>
+            </div>
+            <div class="research-meta-item"><i class="fas fa-tag"></i>
+              <span data-en="Community Health · Nutrition · Diabetes" data-ar="صحة المجتمع · التغذية · السكري">Community Health · Nutrition · Diabetes</span>
+            </div>
+          </div>
+          <p class="research-desc"
+             data-en="This landmark doctoral research investigates the effectiveness of structured nutritional education interventions on the knowledge, attitudes, and practices (KAP) of pregnant women diagnosed with gestational or pre-existing diabetes. The study provides evidence-based recommendations for improving maternal and neonatal health outcomes through targeted nutrition counseling programs in Sudanese healthcare settings."
+             data-ar="يدرس هذا البحث الدكتوراهي الرائد مدى فعالية تدخلات التثقيف الغذائي المنظم على المعارف والمواقف والممارسات لدى النساء الحوامل المصابات بداء السكري الحملي أو السكري السابق. ويقدم الدراسة توصيات مبنية على الأدلة لتحسين نتائج صحة الأم والمولود من خلال برامج إرشاد تغذية موجهة في البيئات الصحية السودانية.">
+            This landmark doctoral research investigates the effectiveness of structured nutritional education interventions on the knowledge, attitudes, and practices (KAP) of pregnant women diagnosed with gestational or pre-existing diabetes. The study provides evidence-based recommendations for improving maternal and neonatal health outcomes through targeted nutrition counseling programs in Sudanese healthcare settings.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= CONTACT ======= -->
+  <section id="contact" aria-labelledby="contact-heading">
+    <div class="container">
+      <div class="section-header text-center reveal">
+        <div class="section-label" data-en="Get in Touch" data-ar="تواصل معنا">Get in Touch</div>
+        <h2 class="section-title" id="contact-heading"
+            data-en="Contact Dr. Rehab"
+            data-ar="تواصل مع الدكتورة رحاب">Contact Dr. Rehab</h2>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Left: info -->
+        <div class="contact-info reveal-left">
+          <h3 data-en="Let's Connect" data-ar="لنتواصل">Let's Connect</h3>
+          <p data-en="Whether you're interested in professional collaboration, academic partnerships, or have questions about nutrition and community health, feel free to reach out."
+             data-ar="سواء كنت مهتمًا بالتعاون المهني أو الشراكات الأكاديمية أو لديك أسئلة حول التغذية وصحة المجتمع، لا تتردد في التواصل.">
+            Whether you're interested in professional collaboration, academic partnerships, or have questions about nutrition and community health, feel free to reach out.
+          </p>
+
+          <div class="contact-detail">
+            <div class="contact-icon"><i class="fas fa-phone"></i></div>
+            <div>
+              <div class="contact-detail-label" data-en="Phone" data-ar="هاتف">Phone</div>
+              <div class="contact-detail-val">+249 118 704 835</div>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+            <div>
+              <div class="contact-detail-label" data-en="Email" data-ar="بريد إلكتروني">Email</div>
+              <div class="contact-detail-val">rehabelsiddig@gmail.com</div>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <div class="contact-detail-label" data-en="Location" data-ar="الموقع">Location</div>
+              <div class="contact-detail-val" data-en="Wad Medani, Gezira State, Sudan" data-ar="ود مدني، ولاية الجزيرة، السودان">Wad Medani, Gezira State, Sudan</div>
+            </div>
+          </div>
+
+          <div class="social-row">
+            <a href="#" class="social-btn" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" class="social-btn" aria-label="ResearchGate"><i class="fab fa-researchgate"></i></a>
+            <a href="#" class="social-btn" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="mailto:rehabelsiddig@gmail.com" class="social-btn" aria-label="Email"><i class="fas fa-envelope"></i></a>
+          </div>
+
+          <!-- Map placeholder -->
+          <div class="map-placeholder" role="img" aria-label="Map of Wad Medani, Gezira State, Sudan">
+            <i class="fas fa-map-marked-alt"></i>
+            <span data-en="Wad Medani, Gezira State, Sudan" data-ar="ود مدني، ولاية الجزيرة، السودان">Wad Medani, Gezira State, Sudan</span>
+            <small style="font-size:0.75rem;opacity:0.6;" data-en="(Embed Google Maps here)" data-ar="(أضف خريطة جوجل هنا)">(Embed Google Maps here)</small>
+          </div>
+        </div>
+
+        <!-- Right: form -->
+        <div class="contact-form reveal-right" role="form" aria-label="Contact form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname" data-en="First Name" data-ar="الاسم الأول">First Name</label>
+              <input type="text" id="fname" name="fname" placeholder="John" autocomplete="given-name" required />
+            </div>
+            <div class="form-group">
+              <label for="lname" data-en="Last Name" data-ar="اسم العائلة">Last Name</label>
+              <input type="text" id="lname" name="lname" placeholder="Doe" autocomplete="family-name" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="email" data-en="Email Address" data-ar="البريد الإلكتروني">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="john@example.com" autocomplete="email" required />
+          </div>
+          <div class="form-group">
+            <label for="subject" data-en="Subject" data-ar="الموضوع">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="Collaboration / Inquiry…" required />
+          </div>
+          <div class="form-group">
+            <label for="message" data-en="Message" data-ar="الرسالة">Message</label>
+            <textarea id="message" name="message" placeholder="Write your message here…" required></textarea>
+          </div>
+          <button type="button" class="form-submit" id="formSubmit">
+            <i class="fas fa-paper-plane"></i>
+            <span data-en="Send Message" data-ar="إرسال الرسالة">Send Message</span>
+          </button>
+          <p id="formMsg" style="margin-top:12px;font-size:0.85rem;color:var(--clr-primary);display:none;"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= REFERENCES ======= -->
+  <section id="references" aria-labelledby="ref-heading">
+    <div class="container">
+      <div class="section-header text-center reveal">
+        <div class="section-label" data-en="References" data-ar="المراجع">References</div>
+        <h2 class="section-title" id="ref-heading"
+            data-en="Professional References"
+            data-ar="المراجع المهنية">Professional References</h2>
+      </div>
+
+      <div style="display:flex;justify-content:center;">
+        <div class="ref-card reveal">
+          <div class="ref-avatar">M</div>
+          <div>
+            <div class="ref-name" data-en="Mona Mohamed Alhassan" data-ar="منى محمد الحسن">Mona Mohamed Alhassan</div>
+            <div class="ref-title" data-en="Director of Nutrition Management" data-ar="مديرة إدارة التغذية">Director of Nutrition Management</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= FOOTER ======= -->
+  <footer role="contentinfo">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <p data-en="Dr. Rehab Elsiddig" data-ar="د. رحاب الصديق">Dr. Rehab Elsiddig</p>
+          <small data-en="Nutrition Specialist | Community Health Researcher | Lecturer<br>PhD in Community Health, University of Gezira"
+                 data-ar="أخصائية تغذية | باحثة صحة مجتمعية | محاضرة<br>دكتوراه في صحة المجتمع، جامعة الجزيرة">
+            Nutrition Specialist | Community Health Researcher | Lecturer<br>
+            PhD in Community Health, University of Gezira
+          </small>
+        </div>
+        <div class="footer-col">
+          <h4 data-en="Quick Links" data-ar="روابط سريعة">Quick Links</h4>
+          <a href="#about"          data-en="About"          data-ar="عن الدكتورة">About</a>
+          <a href="#qualifications" data-en="Qualifications" data-ar="المؤهلات">Qualifications</a>
+          <a href="#experience"     data-en="Experience"     data-ar="الخبرات">Experience</a>
+          <a href="#skills"         data-en="Skills"         data-ar="المهارات">Skills</a>
+          <a href="#research"       data-en="Research"       data-ar="البحث">Research</a>
+        </div>
+        <div class="footer-col">
+          <h4 data-en="Contact" data-ar="تواصل">Contact</h4>
+          <a href="tel:+249118704835">+249 118 704 835</a>
+          <a href="mailto:rehabelsiddig@gmail.com">rehabelsiddig@gmail.com</a>
+          <a data-en="Wad Medani, Gezira, Sudan" data-ar="ود مدني، الجزيرة، السودان">Wad Medani, Gezira, Sudan</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span data-en="© 2025 Dr. Rehab Elsiddig Ahmed Mustafa. All rights reserved."
+              data-ar="© 2025 د. رحاب الصديق أحمد مصطفى. جميع الحقوق محفوظة.">
+          © 2025 Dr. Rehab Elsiddig Ahmed Mustafa. All rights reserved.
+        </span>
+        <a href="#hero" class="back-to-top" aria-label="Back to top"><i class="fas fa-arrow-up"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================
+       JAVASCRIPT — Production-ready
+  ============================ -->
+  <script>
+  (() => {
+    'use strict';
+
+    /* ─────────────────────────────
+       1. LOADER
+    ───────────────────────────── */
+    const loader = document.getElementById('loader');
+    const hideLoader = () => {
+      loader.classList.add('hidden');
+      loader.addEventListener('transitionend', () => loader.remove(), { once: true });
+    };
+
+    if (document.readyState === 'complete') {
+      setTimeout(hideLoader, 400);
+    } else {
+      window.addEventListener('load', () => setTimeout(hideLoader, 400));
+    }
+
+    /* ─────────────────────────────
+       2. NAVBAR SCROLL
+    ───────────────────────────── */
+    const navbar = document.getElementById('navbar');
+    let lastScrollY = 0;
+
+    const handleNavScroll = () => {
+      const sy = window.scrollY;
+      navbar.classList.toggle('scrolled', sy > 60);
+      lastScrollY = sy;
+    };
+
+    window.addEventListener('scroll', handleNavScroll, { passive: true });
+    handleNavScroll(); // init state
+
+    /* ─────────────────────────────
+       3. HAMBURGER / MOBILE MENU
+    ───────────────────────────── */
+    const hamburger   = document.getElementById('hamburger');
+    const mobileMenu  = document.getElementById('mobileMenu');
+    let menuOpen = false;
+
+    const toggleMenu = (force) => {
+      menuOpen = force !== undefined ? force : !menuOpen;
+      hamburger.classList.toggle('open', menuOpen);
+      mobileMenu.classList.toggle('open', menuOpen);
+      hamburger.setAttribute('aria-expanded', String(menuOpen));
+      document.body.style.overflow = menuOpen ? 'hidden' : '';
+    };
+
+    hamburger.addEventListener('click', () => toggleMenu());
+
+    // Close menu when a link is clicked
+    mobileMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => toggleMenu(false));
+    });
+
+    // Close on Escape
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && menuOpen) toggleMenu(false);
+    });
+
+    /* ─────────────────────────────
+       4. DARK / LIGHT MODE
+    ───────────────────────────── */
+    const html       = document.documentElement;
+    const themeToggle = document.getElementById('themeToggle');
+    const themeIcon   = document.getElementById('themeIcon');
+
+    const applyTheme = (dark) => {
+      html.setAttribute('data-theme', dark ? 'dark' : 'light');
+      themeIcon.className = dark ? 'fas fa-sun' : 'fas fa-moon';
+      try { localStorage.setItem('dr-rehab-theme', dark ? 'dark' : 'light'); } catch(_) {}
+    };
+
+    // Restore saved preference
+    let savedTheme;
+    try { savedTheme = localStorage.getItem('dr-rehab-theme'); } catch(_) {}
+    const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+    applyTheme(savedTheme ? savedTheme === 'dark' : prefersDark);
+
+    themeToggle.addEventListener('click', () => {
+      applyTheme(html.getAttribute('data-theme') !== 'dark');
+    });
+
+    /* ─────────────────────────────
+       5. LANGUAGE SWITCHER (EN / AR)
+    ───────────────────────────── */
+    const langToggle = document.getElementById('langToggle');
+    let currentLang = 'en';
+
+    try {
+      const saved = localStorage.getItem('dr-rehab-lang');
+      if (saved === 'ar') currentLang = 'ar';
+    } catch(_) {}
+
+    const applyLang = (lang) => {
+      currentLang = lang;
+      const isAr = lang === 'ar';
+
+      html.setAttribute('lang', lang);
+      html.setAttribute('dir', isAr ? 'rtl' : 'ltr');
+      langToggle.textContent = isAr ? 'EN' : 'AR';
+
+      // Update all translatable elements
+      document.querySelectorAll('[data-en]').forEach(el => {
+        const text = el.getAttribute(`data-${lang}`);
+        if (!text) return;
+
+        // Handle innerHTML for elements with HTML entities / tags
+        if (el.tagName === 'P' || el.tagName === 'SMALL') {
+          el.innerHTML = text;
+        } else if (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA') {
+          el.placeholder = text;
+        } else {
+          el.textContent = text;
+        }
+      });
+
+      try { localStorage.setItem('dr-rehab-lang', lang); } catch(_) {}
+    };
+
+    langToggle.addEventListener('click', () => {
+      applyLang(currentLang === 'en' ? 'ar' : 'en');
+    });
+
+    // Apply saved/initial language after DOM ready
+    applyLang(currentLang);
+
+    /* ─────────────────────────────
+       6. TYPING ANIMATION
+       (Fixed: no TDZ, clean lifecycle)
+    ───────────────────────────── */
+    const typedEl = document.getElementById('typedText');
+
+    const TITLES = {
+      en: [
+        'Nutrition Specialist',
+        'Community Health Researcher',
+        'Lecturer & Educator',
+        'Humanitarian Nutrition Expert'
+      ],
+      ar: [
+        'أخصائية تغذية',
+        'باحثة صحة مجتمعية',
+        'محاضرة وأستاذة',
+        'خبيرة التغذية الإنسانية'
+      ]
+    };
+
+    // --- Typing state (declared before any usage) ---
+    let typingTimer   = null;   // single unified timer reference (setTimeout)
+    let titleIndex    = 0;
+    let charIndex     = 0;
+    let isDeleting    = false;
+    let typingActive  = true;
+
+    const TYPE_SPEED   = 80;
+    const DELETE_SPEED = 45;
+    const PAUSE_AFTER  = 2000;
+    const PAUSE_BEFORE = 400;
+
+    const clearTypingTimer = () => {
+      if (typingTimer !== null) {
+        clearTimeout(typingTimer);
+        typingTimer = null;
+      }
+    };
+
+    const tick = () => {
+      if (!typingActive || !typedEl) return;
+
+      const titles = TITLES[currentLang] || TITLES.en;
+      const current = titles[titleIndex % titles.length];
+
+      if (!isDeleting) {
+        // Typing forward
+        charIndex = Math.min(charIndex + 1, current.length);
+        typedEl.textContent = current.slice(0, charIndex);
+
+        if (charIndex === current.length) {
+          // Finished typing — pause then delete
+          isDeleting = true;
+          typingTimer = setTimeout(tick, PAUSE_AFTER);
+        } else {
+          typingTimer = setTimeout(tick, TYPE_SPEED);
+        }
+      } else {
+        // Deleting
+        charIndex = Math.max(charIndex - 1, 0);
+        typedEl.textContent = current.slice(0, charIndex);
+
+        if (charIndex === 0) {
+          // Move to next title
+          isDeleting = false;
+          titleIndex = (titleIndex + 1) % titles.length;
+          typingTimer = setTimeout(tick, PAUSE_BEFORE);
+        } else {
+          typingTimer = setTimeout(tick, DELETE_SPEED);
+        }
+      }
+    };
+
+    // Start after hero animation delay
+    typingTimer = setTimeout(tick, 1400);
+
+    // Restart on language change without old timer leaking
+    const restartTyping = () => {
+      clearTypingTimer();
+      charIndex   = 0;
+      isDeleting  = false;
+      titleIndex  = 0;
+      if (typedEl) typedEl.textContent = '';
+      typingTimer = setTimeout(tick, 300);
+    };
+
+    langToggle.addEventListener('click', restartTyping);
+
+    // Pause when tab is hidden, resume when visible (performance + correctness)
+    document.addEventListener('visibilitychange', () => {
+      if (document.hidden) {
+        clearTypingTimer();
+      } else {
+        typingTimer = setTimeout(tick, 300);
+      }
+    });
+
+    /* ─────────────────────────────
+       7. SCROLL REVEAL (IntersectionObserver)
+    ───────────────────────────── */
+    const revealEls = document.querySelectorAll('.reveal, .reveal-left, .reveal-right');
+
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          revealObserver.unobserve(entry.target); // fire once
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+
+    revealEls.forEach(el => revealObserver.observe(el));
+
+    /* ─────────────────────────────
+       8. SKILL BAR ANIMATION
+    ───────────────────────────── */
+    const skillFills = document.querySelectorAll('.skill-fill');
+
+    const skillObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const target = entry.target;
+          const pct = target.getAttribute('data-width') || '0';
+          // rAF for smooth paint
+          requestAnimationFrame(() => {
+            target.style.width = pct + '%';
+          });
+          skillObserver.unobserve(target);
+        }
+      });
+    }, { threshold: 0.3 });
+
+    skillFills.forEach(el => skillObserver.observe(el));
+
+    /* ─────────────────────────────
+       9. ANIMATED COUNTERS
+    ───────────────────────────── */
+    const counters = document.querySelectorAll('[data-count]');
+
+    const animateCounter = (el, target) => {
+      const duration = 1500;
+      const start = performance.now();
+
+      const step = (now) => {
+        const progress = Math.min((now - start) / duration, 1);
+        // Ease out cubic
+        const eased = 1 - Math.pow(1 - progress, 3);
+        el.textContent = Math.round(eased * target) + (target >= 20 ? '+' : '');
+        if (progress < 1) requestAnimationFrame(step);
+      };
+
+      requestAnimationFrame(step);
+    };
+
+    const counterObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const target = parseInt(entry.target.getAttribute('data-count'), 10);
+          animateCounter(entry.target, target);
+          counterObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.5 });
+
+    counters.forEach(el => counterObserver.observe(el));
+
+    /* ─────────────────────────────
+       10. ACTIVE NAV LINK on SCROLL
+    ───────────────────────────── */
+    const sections = document.querySelectorAll('section[id]');
+    const navLinks = document.querySelectorAll('.nav-link');
+
+    const activeLinkObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const id = entry.target.getAttribute('id');
+          navLinks.forEach(link => {
+            link.classList.toggle('active', link.getAttribute('href') === `#${id}`);
+          });
+        }
+      });
+    }, { threshold: 0.4 });
+
+    sections.forEach(sec => activeLinkObserver.observe(sec));
+
+    /* ─────────────────────────────
+       11. CONTACT FORM (client-side)
+    ───────────────────────────── */
+    const formSubmit = document.getElementById('formSubmit');
+    const formMsg    = document.getElementById('formMsg');
+
+    formSubmit.addEventListener('click', () => {
+      const fname   = document.getElementById('fname').value.trim();
+      const lname   = document.getElementById('lname').value.trim();
+      const email   = document.getElementById('email').value.trim();
+      const subject = document.getElementById('subject').value.trim();
+      const message = document.getElementById('message').value.trim();
+
+      if (!fname || !lname || !email || !subject || !message) {
+        formMsg.style.color = '#e05252';
+        formMsg.textContent = currentLang === 'ar'
+          ? 'يرجى ملء جميع الحقول المطلوبة.'
+          : 'Please fill in all required fields.';
+        formMsg.style.display = 'block';
+        return;
+      }
+
+      // Basic email validation
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        formMsg.style.color = '#e05252';
+        formMsg.textContent = currentLang === 'ar' ? 'يرجى إدخال بريد إلكتروني صحيح.' : 'Please enter a valid email address.';
+        formMsg.style.display = 'block';
+        return;
+      }
+
+      // Simulate send (replace with actual API call / mailto / emailjs)
+      formSubmit.disabled = true;
+      formSubmit.innerHTML = '<i class="fas fa-spinner fa-spin"></i> <span>Sending…</span>';
+
+      setTimeout(() => {
+        formMsg.style.color = 'var(--clr-primary)';
+        formMsg.textContent = currentLang === 'ar'
+          ? '✓ تم إرسال رسالتك بنجاح! سيتم الرد عليك قريبًا.'
+          : '✓ Message sent successfully! We\'ll get back to you soon.';
+        formMsg.style.display = 'block';
+        formSubmit.disabled = false;
+        formSubmit.innerHTML = '<i class="fas fa-paper-plane"></i> <span>' + (currentLang === 'ar' ? 'إرسال الرسالة' : 'Send Message') + '</span>';
+
+        // Reset form
+        ['fname','lname','email','subject','message'].forEach(id => {
+          document.getElementById(id).value = '';
+        });
+      }, 1200);
+    });
+
+    /* ─────────────────────────────
+       12. SMOOTH SCROLL for anchor links
+    ───────────────────────────── */
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', (e) => {
+        const target = document.querySelector(anchor.getAttribute('href'));
+        if (!target) return;
+        e.preventDefault();
+        const offset = navbar.offsetHeight + 16;
+        const top = target.getBoundingClientRect().top + window.scrollY - offset;
+        window.scrollTo({ top, behavior: 'smooth' });
+      });
+    });
+
+    /* ─────────────────────────────
+       13. CLEANUP on unload (memory leak prevention)
+    ───────────────────────────── */
+    window.addEventListener('beforeunload', () => {
+      typingActive = false;
+      clearTypingTimer();
+      revealObserver.disconnect();
+      skillObserver.disconnect();
+      counterObserver.disconnect();
+      activeLinkObserver.disconnect();
+    });
+
+  })();
+  </script>
+
+</body>
+</html>
